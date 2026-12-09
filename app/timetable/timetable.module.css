@@ -1,0 +1,15 @@
+.grid { display: grid; grid-template-columns: 56px minmax(640px, 1fr); row-gap: 8px; }
+.corner { height: 22px; }
+.axis { position: relative; height: 22px; border-bottom: 1.5px dashed color-mix(in srgb, var(--line) 25%, transparent); }
+.axis span { position: absolute; transform: translateX(-50%); font: 600 .7rem var(--font-mono); color: var(--muted); }
+.rowWrap { display: contents; }
+.day { font: 800 .8rem var(--font-mono); display: grid; place-items: center; border: 2px solid var(--line); border-radius: 10px; background: var(--card); }
+.today { background: var(--ink); color: var(--paper); }
+.lane { position: relative; height: 64px; background: repeating-linear-gradient(90deg, transparent 0 calc(100% / 8 - 1px), color-mix(in srgb, var(--line) 6%, transparent) calc(100% / 8 - 1px) calc(100% / 8)); border-radius: 10px; }
+.block { position: absolute; top: 4px; bottom: 4px; border: 2px solid var(--line); border-radius: 10px; padding: 5px 7px; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 1px; color: var(--on-tint); font-size: .78rem; box-shadow: 2px 2px 0 var(--line); }
+.block b { font-family: var(--font-display); font-size: .82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.block span { font: .68rem var(--font-mono); opacity: .75; }
+.lunch { background: repeating-linear-gradient(45deg, var(--paper-2) 0 6px, var(--card) 6px 12px); box-shadow: none; border-style: dashed; align-items: center; color: var(--ink); }
+.live { outline: 3px solid var(--danger); outline-offset: 1px; }
+.nowLine { position: absolute; top: -4px; bottom: -4px; width: 3px; background: var(--danger); z-index: 3; border-radius: 3px; }
+.x { position: absolute; top: 2px; right: 3px; border: 1.5px solid var(--line); border-radius: 6px; background: #fff; cursor: pointer; font-weight: 800; line-height: 1; padding: 0 5px; }

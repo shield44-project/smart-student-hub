@@ -1,0 +1,21 @@
+# Firebase App Hosting config (see DEPLOY.md, option B).
+# One instance only: the app keeps its data in a SQLite file, which must not be split across instances.
+runConfig:
+  minInstances: 0
+  maxInstances: 1
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 1024
+
+env:
+  # Cloud Run's disk is temporary: data in /tmp is wiped on every redeploy or idle restart.
+  - variable: DB_PATH
+    value: /tmp/app.db
+    availability:
+      - RUNTIME
+  # Public OAuth client ID for Google Classroom sync (not a secret). Must be available at build time.
+  - variable: NEXT_PUBLIC_GOOGLE_CLIENT_ID
+    value: 493061764890-cdbc9u0b0d47p6mu7p1kbmher88ge6g5.apps.googleusercontent.com
+    availability:
+      - BUILD
+      - RUNTIME

@@ -1,0 +1,16 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: smart-student-hub
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/me
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      # Public OAuth client ID for Google Classroom sync (not a secret)
+      - key: NEXT_PUBLIC_GOOGLE_CLIENT_ID
+        value: 493061764890-cdbc9u0b0d47p6mu7p1kbmher88ge6g5.apps.googleusercontent.com

@@ -1,0 +1,24 @@
+{
+  "name": "smart-student-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Student Hub - academic support platform for RVCE students",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}",
+    "sync:resources": "node scripts/sync-resources.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "^0.2.89",
+    "mathjs": "^15.3.0",
+    "next": "^16.5.1",
+    "pdfjs-dist": "^5.7.284",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  }
+}

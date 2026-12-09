@@ -1,0 +1,2044 @@
+[
+ {
+  "code": "MA231TC",
+  "title": "Linear Algebra and Probability Theory",
+  "short": "MATHS",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Linear Algebra \u2013 I: Vector spaces, subspaces, linear dependence and independence, basis, dimension, four fundamental subspaces, rank-nullity theorem. Linear transformations: dilation, reflection, projection, and rotation matrices.",
+    "extended": "",
+    "topics": [
+     "Linear Algebra \u2013 I",
+     "Vector spaces",
+     "subspaces",
+     "linear dependence and independence",
+     "basis",
+     "dimension",
+     "four fundamental subspaces",
+     "rank-nullity theorem",
+     "Linear transformations",
+     "dilation",
+     "reflection",
+     "projection",
+     "and rotation matrices"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Linear Algebra - II: Inner Products, orthogonal matrices, orthogonal and orthonormal bases, Gram-Schmidt process, QR-factorization. Eigen values and Eigen vectors (recapitulation), diagonalization of a matrix (symmetric matrices) and singular value decomposition(SVD).",
+    "extended": "",
+    "topics": [
+     "Linear Algebra - II",
+     "Inner Products",
+     "orthogonal matrices",
+     "orthogonal and orthonormal bases",
+     "Gram-Schmidt process",
+     "QR-factorization",
+     "Eigen values and Eigen vectors (recapitulation)"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Random Variables:Random variables-discrete and continuous, probability mass function, probability density function, cumulative distribution function, mean and variance. Two or more random variables - Joint probability mass function, joint probability density function, conditional distribution and independence, Covariance and Correlation.",
+    "extended": "",
+    "topics": [
+     "Random Variables",
+     "Random variables-discrete and continuous",
+     "probability mass function",
+     "probability density function",
+     "cumulative distribution function",
+     "mean and variance",
+     "Two or more random variables - Joint probability mass function",
+     "joint probability density function",
+     "conditional distribution and independence",
+     "Covariance and Correlation"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Probability Distributions and Sampling Theory: Discrete and continuous distributions - Binomial, Poisson, Exponential and Normal. Sampling theory- Sampling, sampling distributions Simple random sampling (with replacement and without replacement). Standard error, Central limit theorem, sampling distributions of means (sigma known), sampling distributions of proportions.",
+    "extended": "",
+    "topics": [
+     "Probability Distributions and Sampling Theory",
+     "Discrete and continuous distributions - Binomial",
+     "Poisson",
+     "Exponential and Normal",
+     "Sampling theory- Sampling",
+     "Standard error",
+     "Central limit theorem",
+     "sampling distributions of means (sigma known)",
+     "sampling distributions of proportions"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Inferential Statistics:Principles of Statistical Inference, Test of hypothesis - Null and alternative hypothesis, Procedure for statistical testing, Type I and Type II errors, level of significance, Tests involving the normal distribution, one \u2013tailed and two \u2013 tailed tests, P \u2013 value, Special tests of significance for large and small samples (Z, t \u2013 test).",
+    "extended": "",
+    "topics": [
+     "Inferential Statistics",
+     "Principles of Statistical Inference",
+     "Test of hypothesis - Null and alternative hypothesis",
+     "Procedure for statistical testing",
+     "Type I and Type II errors",
+     "level of significance",
+     "Tests involving the normal distribution",
+     "one \u2013tailed and two \u2013 tailed tests",
+     "P \u2013 value",
+     "Special tests of significance for large and small samples (Z",
+     "t \u2013 test)"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CV232TA",
+  "title": "Environment and Sustainability",
+  "short": "BASKET",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "ENVIRONMENT AND ECOSYSTEM: Definition, scope and importance of environment; components of environment; need for environmental awareness. Ecosystem structure and functions, energy flow, ecological succession, biodiversity and ecosystem services. Natural resources, environmental degradation, climate change and global environmental issues.",
+    "extended": "",
+    "topics": [
+     "ENVIRONMENT AND ECOSYSTEM",
+     "Definition",
+     "scope and importance of environment",
+     "components of environment",
+     "need for environmental awareness",
+     "Ecosystem structure and functions",
+     "energy flow",
+     "ecological succession",
+     "biodiversity and ecosystem services",
+     "Natural resources",
+     "environmental degradation",
+     "climate change and global environmental issues"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "NATURAL RESOURCES AND ENVIRONMENTAL MANAGEMENT : Water demand and conservation, rainwater harvesting and runoff estimation. Municipal solid waste, hazardous waste and e-waste management. Waste minimization techniques, landfill concepts and numerical problems on waste generation. Sustainable utilization of water, land and energy resources.",
+    "extended": "",
+    "topics": [
+     "NATURAL RESOURCES AND ENVIRONMENTAL MANAGEMENT",
+     "Water demand and conservation",
+     "rainwater harvesting and runoff estimation",
+     "Municipal solid waste",
+     "hazardous waste and e-waste management",
+     "Waste minimization techniques",
+     "landfill concepts and numerical problems on waste generation",
+     "Sustainable utilization of water",
+     "land and energy resources"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "SUSTAINABLE DEVELOPMENT AND CIRCULAR ECONOMY : Concept of development and sustainability; economic, social and environmental dimensions; challenges to sustainability. Millennium Development Goals (MDGs) and Sustainable Development Goals (SDGs). Systems thinking, circular economy, industrial ecology and life-cycle thinking. Applications to water, energy, food, land, forests and waste management.",
+    "extended": "",
+    "topics": [
+     "SUSTAINABLE DEVELOPMENT AND CIRCULAR ECONOMY",
+     "Concept of development and sustainability",
+     "economic",
+     "social and environmental dimensions",
+     "challenges to sustainability",
+     "Millennium Development Goals (MDGs) and Sustainable Development Goals (SDGs)",
+     "Systems thinking",
+     "circular economy",
+     "industrial ecology and life-cycle thinking",
+     "Applications to water",
+     "energy",
+     "food",
+     "land",
+     "forests and waste management"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "GREEN TECHNOLOGIES AND EMERGING TOOLS FOR SUSTAINABILITY : Energy management and conservation. Hydrogen, ocean, tidal and geothermal energy. Sustainable urbanization, green buildings and green materials. AI for climate modelling, biodiversity assessment, pollution monitoring using sensors and satellite data, AI and GIS for resource mapping, smart water management, air quality forecasting, disaster prediction and smart waste management.",
+    "extended": "",
+    "topics": [
+     "GREEN TECHNOLOGIES AND EMERGING TOOLS FOR SUSTAINABILITY",
+     "Energy management and conservation",
+     "Hydrogen",
+     "ocean",
+     "tidal and geothermal energy",
+     "Sustainable urbanization",
+     "green buildings and green materials",
+     "AI for climate modelling",
+     "biodiversity assessment",
+     "pollution monitoring using sensors and satellite data",
+     "AI and GIS for resource mapping",
+     "smart water management",
+     "air quality forecasting",
+     "disaster prediction and smart waste management"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "ENVIRONMENTAL GOVERNANCE, SAFETY AND CSR : Environmental protection and environmental legislation. Environmental audit. Occupational Health and Safety Management Systems (OHSMS), ISO 45001:2018. Fire safety, prevention and firefighting systems. Corporate Social Responsibility (CSR), stakeholder management, sustainability reporting (GRI, DJSI, CEPI) and investor perspectives.",
+    "extended": "",
+    "topics": [
+     "ENVIRONMENTAL GOVERNANCE",
+     "SAFETY AND CSR",
+     "Environmental protection and environmental legislation",
+     "Environmental audit",
+     "Occupational Health and Safety Management Systems (OHSMS)",
+     "ISO 45001",
+     "2018",
+     "Fire safety",
+     "prevention and firefighting systems",
+     "Corporate Social Responsibility (CSR)",
+     "stakeholder management",
+     "sustainability reporting (GRI",
+     "DJSI",
+     "CEPI) and investor perspectives"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "ME232TB",
+  "title": "Material Science for Engineers",
+  "short": "BASKET",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Review of mechanical properties: Stress-strain diagram, elastic deformation, plastic deformation, Yield point phenomena, hardness, impact energy, ductile fracture, brittle fracture. textbfFatigue and Creep of materials: Types of cyclic loading, S\u2013N curve and fatigue properties, mechanism of fatigue failure, Factors affecting fatigue life, Creep curve and stages, Creep mechanisms.",
+    "extended": "",
+    "topics": [
+     "Review of mechanical properties",
+     "Stress-strain diagram",
+     "elastic deformation",
+     "plastic deformation",
+     "Yield point phenomena",
+     "hardness",
+     "impact energy",
+     "ductile fracture",
+     "brittle fracture",
+     "textbfFatigue and Creep of materials",
+     "Types of cyclic loading",
+     "S\u2013N curve and fatigue properties",
+     "mechanism of fatigue failure",
+     "Factors affecting fatigue life",
+     "Creep curve and stages",
+     "Creep mechanisms"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Crystal imperfections and plastic deformation: Types of defects, dislocations in plastic deformation, Solid solutions, Hume Rothery Rules, Critical resolved shear stress.//Strengthening mechanisms: Grain size strengthening, Solid solution strengthening, Strain (work) hardening, Precipitation and dispersion strengthening",
+    "extended": "",
+    "topics": [
+     "Crystal imperfections and plastic deformation",
+     "Types of defects",
+     "dislocations in plastic deformation",
+     "Solid solutions",
+     "Hume Rothery Rules",
+     "Critical resolved shear stress.//Strengthening mechanisms",
+     "Grain size strengthening",
+     "Solid solution strengthening",
+     "Strain (work) hardening",
+     "Precipitation and dispersion strengthening"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Phase Diagrams and Fe-C equilibrium diagram: Introduction to phase, phase diagrams, Gibbs phase rule, Lever rule, cooling curves, Isomorphous alloy system, Iron-Iron carbide phase diagramInvariant reactions. Solidification: Nucleation, homogeneous nucleation, heterogeneous nucleation, crystal growth",
+    "extended": "",
+    "topics": [
+     "Phase Diagrams and Fe-C equilibrium diagram",
+     "Introduction to phase",
+     "phase diagrams",
+     "Gibbs phase rule",
+     "Lever rule",
+     "cooling curves",
+     "Isomorphous alloy system",
+     "Iron-Iron carbide phase diagramInvariant reactions",
+     "Solidification",
+     "Nucleation",
+     "homogeneous nucleation",
+     "heterogeneous nucleation",
+     "crystal growth"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Heat treatment of ferrous materials: Annealing, normalizing, hardening, tempering. TTT and CCTDiagrams. Surface heat treatment processes: carburizing, nitriding, cyaniding, flame, and induction hardening. Defects in heat treatment.",
+    "extended": "",
+    "topics": [
+     "Heat treatment of ferrous materials",
+     "Annealing",
+     "normalizing",
+     "hardening",
+     "tempering",
+     "TTT and CCTDiagrams",
+     "Surface heat treatment processes",
+     "carburizing",
+     "nitriding",
+     "cyaniding",
+     "flame",
+     "and induction hardening",
+     "Defects in heat treatment"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Modern Semiconductor Processing: Introduction, Unit processes - oxidation, photolithography, etching and doping, process sequences, information flow, process organization, goals of semiconductor manufacturing.Heat treatment of Electronic Materials: Purpose of heat treatment in electronic materials, Annealing, baking, solder reflow, oxidation, diffusion, rapid thermal processing.",
+    "extended": "",
+    "topics": [
+     "Modern Semiconductor Processing",
+     "Introduction",
+     "Unit processes - oxidation",
+     "photolithography",
+     "etching and doping",
+     "process sequences",
+     "information flow",
+     "process organization",
+     "goals of semiconductor manufacturing.Heat treatment of Electronic Materials",
+     "Purpose of heat treatment in electronic materials",
+     "Annealing",
+     "baking",
+     "solder reflow",
+     "oxidation",
+     "diffusion",
+     "rapid thermal processing"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "BT232TD",
+  "title": "Bioinspired Engineering",
+  "short": "BASKET",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Foundations of Bioinspired Engineering Biomimetics, nature inspired Technologies: Biological engineering principle, Termites; Sustainable buildings, Insect foot adaptations for adhesion, Birds/Insects- flights/ aerodynamics, Mosquito inspired micro needle. Bees and Honeycomb Structure. Velcro: Hook and Lever mechanism, Kingfisher beak - Bullet train, Whale fins - Turbine blades.",
+    "extended": "",
+    "topics": [
+     "Foundations of Bioinspired Engineering Biomimetics",
+     "nature inspired Technologies",
+     "Biological engineering principle",
+     "Termites",
+     "Sustainable buildings",
+     "Insect foot adaptations for adhesion",
+     "Birds/Insects- flights/ aerodynamics",
+     "Mosquito inspired micro needle",
+     "Bees and Honeycomb Structure",
+     "Velcro",
+     "Hook and Lever mechanism",
+     "Kingfisher beak - Bullet train",
+     "Whale fins - Turbine blades"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Nature Inspired Engineering Plant Inspired Technologies: Photosynthesis and Photovoltaic cells, Bionic/Artificial leaf. Lotus leaf effect: nature against nature: repellency against adhesion-bio-inspired nanostructures. Robotic Solutions Inspired by Plant Root. Namib Desert Beetle; Harvesting desert fog- Nature\u2019s water filter.",
+    "extended": "",
+    "topics": [
+     "Nature Inspired Engineering Plant Inspired Technologies",
+     "Photosynthesis and Photovoltaic cells",
+     "Bionic/Artificial leaf",
+     "Lotus leaf effect",
+     "nature against nature",
+     "repellency against adhesion-bio-inspired nanostructures",
+     "Robotic Solutions Inspired by Plant Root",
+     "Namib Desert Beetle",
+     "Harvesting desert fog- Nature\u2019s water filter"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Integrated Bioinspired Systems Bio-Inspired driven technologies for industrial applications: Biosensors: Artificial tongue and nose. Biomimetic echolation. Thermal insulation and storage materials. Polymer-reinforced and ceramic-toughened composites, lightweight biological and bioinspired materials, bio-functional interface, Bio-robotics.",
+    "extended": "",
+    "topics": [
+     "Biosensors",
+     "Artificial tongue and nose",
+     "Biomimetic echolation",
+     "Thermal insulation and storage materials",
+     "Polymer-reinforced and ceramic-toughened composites",
+     "lightweight biological and bioinspired materials",
+     "bio-functional interface",
+     "Bio-robotics"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Bioinspired Computation and Intelligence Bio-inspired computing: Neural networks, evolutionary computing, swarm intelligence, artificial life, and complex networks. Bio-sensing Genetic Algorithms, Artificial Neural Networks. lab-on-chip devices, Artificial intelligence and MEMS.",
+    "extended": "",
+    "topics": [
+     "Bioinspired Computation and Intelligence Bio-inspired computing",
+     "Neural networks",
+     "evolutionary computing",
+     "swarm intelligence",
+     "artificial life",
+     "and complex networks",
+     "Bio-sensing Genetic Algorithms",
+     "Artificial Neural Networks",
+     "lab-on-chip devices",
+     "Artificial intelligence and MEMS"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Bioinspired Systems and Applications Machine, material and Manufacturing: Biopolymers, Bio-steel, Bio- composites, multifunctional biological materials. Bone-inspired lattices, nacre, spider silk, and self-healing materials. Antireflection and photo-thermal biomaterials, Invasive and non-invasive thermal detection inspired by skin. Medical Technologies: Organ system- Circulatory- artificial blood, artificial heart, pacemaker. Respiratory- artificial lungs. Excretory- Artificial kidney and skin. Artificial Support and replacement of human organs: artificial liver and pancreas. Total joint replacements- artificial limbs. Visual prosthesis -artificial / bionic eye.",
+    "extended": "",
+    "topics": [
+     "Bioinspired Systems and Applications Machine",
+     "material and Manufacturing",
+     "Biopolymers",
+     "Bio-steel",
+     "Bio- composites",
+     "multifunctional biological materials",
+     "Bone-inspired lattices",
+     "nacre",
+     "spider silk",
+     "and self-healing materials",
+     "Antireflection and photo-thermal biomaterials",
+     "Invasive and non-invasive thermal detection inspired by skin",
+     "Medical Technologies",
+     "Organ system- Circulatory- artificial blood",
+     "artificial heart",
+     "pacemaker",
+     "Respiratory- artificial lungs",
+     "Excretory- Artificial kidney and skin",
+     "Artificial Support and replacement of human organs",
+     "artificial liver and pancreas",
+     "Total joint replacements- artificial limbs",
+     "Visual prosthesis -artificial / bionic eye"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS233AI",
+  "title": "Data Structures and Applications",
+  "short": "DSA",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction: Abstract Data Types (ADT), Primitive and Non-primitive Data Types, Linear and Non-linear Data Structures. Static and Dynamic Memory Allocation. Linked Lists: Singly, Doubly, Circular, Operations on Linked Lists: Creation, Insertion, Deletion, Traversal, Searching, Applications of Linked Lists.",
+    "extended": "Multi-level or hierarchical linked lists, Polynomial representation and arithmetic using linked lists, Sparse matrix representation, Circular linked lists for round-robin scheduling, Managing dynamic collections (train composition, student records, inventory), Merging and splitting linked lists, Reverse a linked list (iterative and recursive approaches)",
+    "topics": [
+     "Introduction",
+     "Abstract Data Types (ADT)",
+     "Primitive and Non-primitive Data Types",
+     "Linear and Non-linear Data Structures",
+     "Static and Dynamic Memory Allocation",
+     "Linked Lists",
+     "Singly",
+     "Doubly",
+     "Circular",
+     "Operations on Linked Lists",
+     "Creation",
+     "Insertion",
+     "Deletion",
+     "Traversal",
+     "Searching",
+     "Applications of Linked Lists"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Stacks: LIFO concept, abstract data type, Stack operations: push, pop, peek, Implementation using arrays and linked lists. Applications: Expression evaluation and conversion, Parenthesis balancing, Tower of Hanoi",
+    "extended": "Using stacks to eliminate recursion (iterative problem-solving), Implementing multiple stacks in a single array, Undo/Redo operations in text editors, Backtracking problems (maze solving, N-Queens problem), Implementing custom stack variations (Min/Max Stack, Stack of Plates), Simulating browser history navigation, Stock Span Problem, Reverse a Stack Without Extra Space, Balanced parentheses checking, Largest Rectangle in Histogram",
+    "topics": [
+     "Stacks",
+     "LIFO concept",
+     "abstract data type",
+     "Stack operations",
+     "push",
+     "pop",
+     "peek",
+     "Implementation using arrays and linked lists",
+     "Applications",
+     "Expression evaluation and conversion",
+     "Parenthesis balancing",
+     "Tower of Hanoi"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Queues: FIFO concept, abstract data type, Queue operations: enqueue, dequeue, front, rear. Types: Simple, Circular, Double-Ended, Priority Queues. Implementation using arrays and linked lists. Applications: Scheduling, buffering, simulation problems",
+    "extended": "Implementing multiple queues in a single array, Circular queue operations and efficiency analysis, Double-ended queues (Deque) and applications, Custom queue applications (printer/job scheduling, CPU task buffering, Josephus problem, round-robin scheduling). Combining stack and queue operations for complex problems, BFS in graphs using queue",
+    "topics": [
+     "Queues",
+     "FIFO concept",
+     "abstract data type",
+     "Queue operations",
+     "enqueue",
+     "dequeue",
+     "front",
+     "rear",
+     "Types",
+     "Simple",
+     "Circular",
+     "Double-Ended",
+     "Priority Queues",
+     "Implementation using arrays and linked lists",
+     "Applications",
+     "Scheduling",
+     "buffering",
+     "simulation problems"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Trees: N-ary Trees, Binary Trees, Binary Search Trees, Expression Trees, Forests. Properties and conversion of N-ary tree / Forest to Binary tree. Traversals: Preorder, Inorder, Postorder. Binary Search Tree operations: Creation, Insertion, Deletion, Display. Threaded Binary Tree.",
+    "extended": "Constructing and evaluating expression trees (arithmetic/boolean), Level-order traversal using queues, Finding height/depth, leaf nodes, internal nodes, and node count (recursive and iterative), Lowest Common Ancestor (LCA) problems, Advanced traversal techniques: Morris Traversal (Inorder without recursion/stack), Designing custom trees for real-world hierarchical data (file systems, organizational charts), Expression tree evaluation",
+    "topics": [
+     "Trees",
+     "N-ary Trees",
+     "Binary Trees",
+     "Binary Search Trees",
+     "Expression Trees",
+     "Forests",
+     "Properties and conversion of N-ary tree / Forest to Binary tree",
+     "Traversals",
+     "Preorder",
+     "Inorder",
+     "Postorder",
+     "Binary Search Tree operations",
+     "Creation",
+     "Insertion",
+     "Deletion",
+     "Display",
+     "Threaded Binary Tree"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Binary Heap: Definition, Construction, Applications Advanced Trees: AVL Trees, B Tree, B+ Tree, Splay, Tries Graphs: Introduction, Properties, Representation (Adjacency Matrix, Adjacency List) Hashing: Open Hashing, Closed Hashing, Collision and Collision Resolution Strategies.Selflearning / Extended Topics (Application-Oriented):Heap applications: Priority Queue, Heap Sort, Top-K elements in datasets, AVL Trees for balanced search, B/B+ Trees for database indexing, Splay Trees for frequently accessed data / cache simulation, Tries for dictionary search, autocomplete, prefix search, Graph applications: Social networks, Pathfinding (BFS/DFS), Cycle detection, Connected components, Hashing applications: Symbol tables in compilers, caching, database indexing, Heap Sort variations, BFS/DFS for shortest path, cycle detection in graphs.",
+    "extended": "",
+    "topics": [
+     "Binary Heap",
+     "Definition",
+     "Construction",
+     "Applications Advanced Trees",
+     "AVL Trees",
+     "B Tree",
+     "B+ Tree",
+     "Splay",
+     "Tries Graphs",
+     "Introduction",
+     "Properties",
+     "Representation (Adjacency Matrix",
+     "Adjacency List) Hashing",
+     "Open Hashing",
+     "Closed Hashing",
+     "Heap applications",
+     "Priority Queue",
+     "Heap Sort",
+     "Top-K elements in datasets",
+     "AVL Trees for balanced search",
+     "B/B+ Trees for database indexing",
+     "Splay Trees for frequently accessed data / cache simulation",
+     "Tries for dictionary search",
+     "autocomplete",
+     "prefix search",
+     "Graph applications",
+     "Social networks",
+     "Pathfinding (BFS/DFS)",
+     "Cycle detection",
+     "Connected components"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS234AI",
+  "title": "Applied Digital Logic Design and Computer Organization",
+  "short": "ADLD",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Arithmetic: Addition and Subtraction of Signed Numbers, Multiplication of Unsigned Numbers, Multiplication of Signed Numbers, Fast Multiplication, Bit-Pair Recoding of Multipliers, Integer Division, Floating-Point Numbers and their single precision representation. Simplification: Karnaugh Maps and Quine Mc-Cluskey method to obtain minimal Expressions for Complete Boolean and Incomplete Boolean Expressions.",
+    "extended": "",
+    "topics": [
+     "Arithmetic",
+     "Addition and Subtraction of Signed Numbers",
+     "Multiplication of Unsigned Numbers",
+     "Multiplication of Signed Numbers",
+     "Fast Multiplication",
+     "Bit-Pair Recoding of Multipliers",
+     "Integer Division",
+     "Floating-Point Numbers and their single precision representation",
+     "Simplification"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Logic Design Using Combinational Circuits: Binary parallel adder, Carry Look Ahead Adders, Magnitude Comparator, Decoders, Encoders, Multiplexers.Logic Design Using Sequential Circuits: Flip-Flops and Applications - The Basic Bistable Elements, Latches, Timing Considerations, aster-Slave Flip-Flops, Pulse-Triggered Flip-Flops), EdgeTriggered Flip- Flops, Characteristic Equations, Registers - SISO, SIPO, PISO, PIPO and Universal Shift Register",
+    "extended": "",
+    "topics": [
+     "Logic Design Using Combinational Circuits",
+     "Binary parallel adder",
+     "Carry Look Ahead Adders",
+     "Magnitude Comparator",
+     "Decoders",
+     "Encoders",
+     "Multiplexers.Logic Design Using Sequential Circuits",
+     "Flip-Flops and Applications - The Basic Bistable Elements",
+     "Latches",
+     "Timing Considerations",
+     "aster-Slave Flip-Flops",
+     "Pulse-Triggered Flip-Flops)",
+     "EdgeTriggered Flip- Flops",
+     "Characteristic Equations",
+     "Registers - SISO",
+     "SIPO",
+     "PISO",
+     "PIPO and Universal Shift Register"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Applications of FlipFlops: Binary Ripple Counters, Synchronous Binary Counters, Counters based on Shift Registers. Design of Synchronous Counters and Self-Correcting Counters Study and design of Synchronous Sequential Networks: Synchronous Sequential Networks - Structure and operation of Clocked synchronous Sequential Networks, Analysis of Clocked Synchronous Sequential Networks, Modelling clocked synchronous sequential network behaviour, StateTable Reduction.",
+    "extended": "",
+    "topics": [
+     "Applications of FlipFlops",
+     "Binary Ripple Counters",
+     "Synchronous Binary Counters",
+     "Counters based on Shift Registers",
+     "Analysis of Clocked Synchronous Sequential Networks",
+     "Modelling clocked synchronous sequential network behaviour",
+     "StateTable Reduction"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Basic Structure of Computers: Functional Units, Basic Operational Concepts, Performance \u2013 Technology and Parallelism.Instruction Set Architecture: Memory Locations and Addresses, Memory Operations, Instructions and Instruction Sequencing, Addressing Modes, Assembly Language- Assembler Directives, Assembly and Execution of Programs. Stacks, Subroutines- Subroutine Nesting and the Processor Stack, Parameter Passing, The Stack Frame, Overview of ARM and X86 architecture. Overview of instruction level parallelism and pipelining.",
+    "extended": "",
+    "topics": [
+     "Basic Structure of Computers",
+     "Functional Units",
+     "Basic Operational Concepts",
+     "Performance \u2013 Technology and Parallelism.Instruction Set Architecture",
+     "Memory Locations and Addresses",
+     "Memory Operations",
+     "Instructions and Instruction Sequencing",
+     "Addressing Modes",
+     "Assembly Language- Assembler Directives",
+     "Assembly and Execution of Programs",
+     "Stacks",
+     "Subroutines- Subroutine Nesting and the Processor Stack",
+     "Parameter Passing",
+     "The Stack Frame",
+     "Overview of ARM and X86 architecture",
+     "Overview of instruction level parallelism and pipelining"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Basic Processing Unit: Fundamental Concepts, Instruction Execution, Hardware Components, Instruction Fetch and Execution Steps, Control Signals, Hardwired Control. Concept and advantages of Micro -programmed control.The Memory System: Basic Concepts, Semiconductor RAM Memories, Read-only Memories, Memory Hierarchy, Cache Memories- Mapping Functions, Examples of Mapping Techniques, Performance Considerations.Input/Output: External Devices, Programmed driven I/O, Interrupt processing, Design Issues, drawbacks of programmed driven I/O, Direct memory Access Function Part - A Experiments to be performed using trainer kit / Verilog/Logsim 1. Realization of Excess-3 Code converter with Parallel Adder and Subtractor using 4-bit adder, using the IC \u2013 7483 2. Realization of Full Adder and Full Subtractor using Multiplexers IC 74153. 3. Design and realization of One Bit and Two-Bit Magnitude Comparator using logic Gates. 4. Realization of Encoders and Decoders 1. Realization of Binary to Gray Code Converter using decoders, using the IC 74139. 2. Realization of single digit Seven segment display using the BCD to seven segment decoders, using the IC\u20137447 and Realization of Priority Encoder using IC\u201374147. 5. Design and Realization of Master-Slave JK Flip Flop using only NAND Gates 6. Design a 4bit Universal Shift Register using D Flip-Flops. Demonstrate the application of SR to build Ring Counter and Johnson Counter Using Simulator 7. Design of Mod-N Synchronous counters using JK/D/T Flip-Flops Using Simulator. Part-B- Innovative Experiments (IE) / Open Ended Experiments 8. Design a 4/8-bit CPU using the LOGISIM simulator, for the following specifications. \u0088 Program Counter (Assume 256 locations of program/code memory) \u0088 Instruction Register (Assume instruction size as 16 bit) \u0088 General Purpose Registers (RISC type-R0-R7): Use Harvard & Multiple Bus Architecture \u0088 ALU (to support 4-bit integer arithmetic operations& 4-bit logical operations) \u0088 Memory \u2013 1024 locations of ROM (to store instructions of size 16 bit) and 256 RAM (to store 4-bit data) \u0088 Implement the following instructions namely: MOV, ADD, SUB, LOAD, STORE, AND, XOR, NOT, BRANCH, BRANCH ON CONDITION. \u0088 Result to be displayed on 7-segment displays / reg tab of LOGISIM",
+    "extended": "",
+    "topics": [
+     "Basic Processing Unit",
+     "Fundamental Concepts",
+     "Instruction Execution",
+     "Hardware Components",
+     "Instruction Fetch and Execution Steps",
+     "Control Signals",
+     "Hardwired Control",
+     "Concept and advantages of Micro -programmed control.The Memory System",
+     "Basic Concepts",
+     "Semiconductor RAM Memories",
+     "Read-only Memories",
+     "Memory Hierarchy",
+     "Cache Memories- Mapping Functions",
+     "Examples of Mapping Techniques",
+     "Performance Considerations.Input/Output",
+     "External Devices",
+     "Programmed driven I/O",
+     "Interrupt processing",
+     "Design Issues",
+     "drawbacks of programmed driven I/O",
+     "using the IC \u2013 7483 2",
+     "Realization of Full Adder and Full Subtractor using Multiplexers IC 74153",
+     "Realization of Encoders and Decoders 1",
+     "Realization of Binary to Gray Code Converter using decoders",
+     "using the IC 74139",
+     "using the IC\u20137447 and Realization of Priority Encoder using IC\u201374147",
+     "Design and Realization of Master-Slave JK Flip Flop using only NAND Gates 6",
+     "Design a 4bit Universal Shift Register using D Flip-Flops",
+     "Design of Mod-N Synchronous counters using JK/D/T Flip-Flops Using Simulator",
+     "Part-B- Innovative Experiments (IE) / Open Ended Experiments 8"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS235AT",
+  "title": "Operating Systems",
+  "short": "OS",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "System Structures: Operating system services, System Calls, Operating System Structure, iOS Architecture, Android architecture Process Concept: Process Concept, Process Scheduling, Operations on Processes, Inter-process Communication. Threads: Overview, Multithreading models, Multi-core Programming, Pthreads",
+    "extended": "",
+    "topics": [
+     "System Structures",
+     "Operating system services",
+     "System Calls",
+     "Operating System Structure",
+     "iOS Architecture",
+     "Android architecture Process Concept",
+     "Process Concept",
+     "Process Scheduling",
+     "Operations on Processes",
+     "Inter-process Communication",
+     "Threads",
+     "Overview",
+     "Multithreading models",
+     "Multi-core Programming",
+     "Pthreads"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "CPU schedulingCPU scheduling - Basic concepts, scheduling criteria, scheduling algorithms-FCFS, SJF, RR, priority, Real time scheduling Process Synchronization Background, The Critical section problem, Peterson\u2019s Solution, Synchronization hardware, Semaphores, Classic problems of synchronization.",
+    "extended": "",
+    "topics": [
+     "CPU schedulingCPU scheduling - Basic concepts",
+     "scheduling criteria",
+     "scheduling algorithms-FCFS",
+     "SJF",
+     "priority",
+     "Real time scheduling Process Synchronization Background",
+     "The Critical section problem",
+     "Peterson\u2019s Solution",
+     "Synchronization hardware",
+     "Semaphores",
+     "Classic problems of synchronization"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Main Memory ManagementAddress binding, Logical versus physical-address space, dynamic loading, Dynamic linking and shared libraries, Swapping, Contiguous allocation, Paging, Segmentation",
+    "extended": "",
+    "topics": [
+     "Main Memory ManagementAddress binding",
+     "Logical versus physical-address space",
+     "dynamic loading",
+     "Dynamic linking and shared libraries",
+     "Swapping",
+     "Contiguous allocation",
+     "Paging",
+     "Segmentation"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Virtual memoryDemand paging, Page replacement algorithms: FIFO page replacement, Optimal page replacement, LRU page replacement, LRU approximation page replacement, Allocation of frames, Thrashing.",
+    "extended": "",
+    "topics": [
+     "Virtual memoryDemand paging",
+     "Page replacement algorithms",
+     "FIFO page replacement",
+     "Optimal page replacement",
+     "LRU page replacement",
+     "LRU approximation page replacement",
+     "Allocation of frames",
+     "Thrashing"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "File Systems:File System Structure, File Operations, Directory Implementation, Allocation Methods. Case Study: NTFS, FAT/FAT32/exFAT,ext2/ext3/ext4, Virtual File System(VFS),System Protection: Goals, Principles and Domain of Protection, Access Matrix, Implementation of the Access Matrix, Access Control",
+    "extended": "",
+    "topics": [
+     "File Systems",
+     "File System Structure",
+     "File Operations",
+     "Directory Implementation",
+     "Allocation Methods",
+     "Case Study",
+     "NTFS",
+     "FAT/FAT32/exFAT,ext2/ext3/ext4",
+     "Virtual File System(VFS),System Protection",
+     "Goals",
+     "Principles and Domain of Protection",
+     "Access Matrix",
+     "Implementation of the Access Matrix",
+     "Access Control"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CY236AT",
+  "title": "Foundations of Cryptography",
+  "short": "FOC",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to Number Theory: Divisibility and the Division Algorithm, The Euclidean Algorithm, Modular Arithmetic, Prime Numbers, Fermat\u2019s and Euler\u2019s Theorems, Testing for Primality and The Chinese Remainder Theorem. Traditional Symmetric-Key Ciphers: Monoalphabetic Ciphers, Polyalphabetic Ciphers, and Transposition Ciphers. Stream Ciphers and Block Ciphers: Stream Ciphers and Block Ciphers.",
+    "extended": "",
+    "topics": [
+     "Introduction to Number Theory",
+     "Divisibility and the Division Algorithm",
+     "The Euclidean Algorithm",
+     "Modular Arithmetic",
+     "Prime Numbers",
+     "Fermat\u2019s and Euler\u2019s Theorems",
+     "Testing for Primality and The Chinese Remainder Theorem",
+     "Traditional Symmetric-Key Ciphers",
+     "Monoalphabetic Ciphers",
+     "Polyalphabetic Ciphers",
+     "and Transposition Ciphers",
+     "Stream Ciphers and Block Ciphers",
+     "Stream Ciphers and Block Ciphers"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Data Encryption Standard (DES): Historical overview, DES structure, key design principles, security properties, and weaknesses; detailed manual round-by-round analysis is de-emphasized. Advanced Encryption Standard (AES): Finite Field Arithmetic, AES Structure, AES Transformation Functions, AES Key Expansion, AES implementation, and AES-based authenticated encryption using Galois/Counter Mode (GCM).",
+    "extended": "",
+    "topics": [
+     "Data Encryption Standard (DES)",
+     "Historical overview",
+     "DES structure",
+     "key design principles",
+     "security properties",
+     "and weaknesses",
+     "detailed manual round-by-round analysis is de-emphasized",
+     "Advanced Encryption Standard (AES)",
+     "Finite Field Arithmetic",
+     "AES Structure",
+     "AES Transformation Functions",
+     "AES Key Expansion",
+     "AES implementation",
+     "and AES-based authenticated encryption using Galois/Counter Mode (GCM)"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Authenticated Encryption with Associated Data (AEAD): Concepts and security requirements; AES-GCM and ChaCha20-Poly1305. Public-Key Cryptography and RSA: Principles of Public-Key Cryptosystems, RSA Algorithm, Diffie-Hellman Key Exchange, ElGamal Cryptographic System, Elliptic Curve Arithmetic, and Elliptic Curve Cryptography.",
+    "extended": "",
+    "topics": [
+     "Authenticated Encryption with Associated Data (AEAD)",
+     "Concepts and security requirements",
+     "AES-GCM and ChaCha20-Poly1305",
+     "Public-Key Cryptography and RSA",
+     "Principles of Public-Key Cryptosystems",
+     "RSA Algorithm",
+     "Diffie-Hellman Key Exchange",
+     "ElGamal Cryptographic System",
+     "Elliptic Curve Arithmetic",
+     "and Elliptic Curve Cryptography"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Cryptographic Hash Functions: SHA-256, SHA-512, SHA-3; MD5 as a historical example of a cryptographically broken hash function and its limitations. Digital Signatures: Digital Signatures and Digital Signature Algorithm. Key Management and Distribution: Distribution of Public Keys, X.509 Certificates, Kerberos, and modern enterprise/cloud Key Management Services (KMS), including AWS KMS and HashiCorp Vault.",
+    "extended": "",
+    "topics": [
+     "Cryptographic Hash Functions",
+     "SHA-256",
+     "SHA-512",
+     "SHA-3",
+     "Digital Signatures",
+     "Digital Signatures and Digital Signature Algorithm",
+     "Key Management and Distribution",
+     "Distribution of Public Keys",
+     "X.509 Certificates",
+     "Kerberos",
+     "and modern enterprise/cloud Key Management Services (KMS)",
+     "including AWS KMS and HashiCorp Vault"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Transport level security: Web Security Considerations, TLS, and TLS 1.3 handshake, key exchange, cipher-suite negotiation, and comparison with earlier TLS versions. IP Security: IP Security Network Security: IEEE 802.11i/WPA2 security, and WPA3 Wireless Security. Emerging Cryptography: Introduction to Post-Quantum Cryptography (PQC), quantum threats to RSA and ECC, and NIST-standardized algorithms including ML-KEM (Kyber) and ML-DSA (Dilithium).",
+    "extended": "",
+    "topics": [
+     "Transport level security",
+     "Web Security Considerations",
+     "TLS",
+     "and TLS 1.3 handshake",
+     "key exchange",
+     "cipher-suite negotiation",
+     "and comparison with earlier TLS versions",
+     "IP Security",
+     "IP Security Network Security",
+     "IEEE 802.11i/WPA2 security",
+     "and WPA3 Wireless Security",
+     "Emerging Cryptography",
+     "Introduction to Post-Quantum Cryptography (PQC)",
+     "quantum threats to RSA and ECC"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "MAT149AT",
+  "title": "Bridge Course Mathematics",
+  "short": "BRIDGE COURSE",
+  "sem": 3,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Multivariable Calculus:Partial Differentiation: Introduction, simple problems. Total derivative, composite functions. Jacobians \u2013 simple problems.Vector Differentiation: Introduction, velocity and acceleration, gradient, divergence \u2013 solenoidal vector function, curl \u2013 irrotational vector function and Laplacian, simple problems",
+    "extended": "",
+    "topics": [
+     "Multivariable Calculus",
+     "Partial Differentiation",
+     "Introduction",
+     "simple problems",
+     "Total derivative",
+     "composite functions",
+     "Jacobians \u2013 simple problems.Vector Differentiation",
+     "Introduction",
+     "velocity and acceleration",
+     "gradient",
+     "divergence \u2013 solenoidal vector function",
+     "curl \u2013 irrotational vector function and Laplacian",
+     "simple problems"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Differential Equations:Higher order linear differential equations with constant coefficients, solution of homogeneous equations- Complementary functions. Non-homogeneous equations \u2013 Inverse differential operator method of finding particular integral based on input function (force function).",
+    "extended": "",
+    "topics": [
+     "Differential Equations",
+     "Higher order linear differential equations with constant coefficients",
+     "solution of homogeneous equations- Complementary functions"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Numerical Methods:Solution of algebraic and transcendental equations \u2013 Intermediate value property, Secant method, Newton-Raphson method. Solution of first order ordinary differential equations \u2013 Taylor series and 4th order Runge-Kutta methods. Numerical integration \u2013 Simpson\u2019s 1/3rd, 3/8th and Weddle\u2019s rules. (All methods without proof).",
+    "extended": "",
+    "topics": [
+     "Numerical Methods",
+     "Secant method",
+     "Newton-Raphson method",
+     "Numerical integration \u2013 Simpson\u2019s 1/3rd",
+     "3/8th and Weddle\u2019s rules",
+     "(All methods without proof)"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS241AT",
+  "title": "Discrete Mathematical Structures and Combinatorics",
+  "short": "DMS",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Fundamental Principles of Counting and CombinatoricsThe Rule of Sum and Product, Permutations, Combinations, Principle of Inclusion and Exclusion, Derangements, The Binomial Theorem, Combinations with repetition.Recursive Definitions, Recurrence Relations Recursive definition, First order linear recurrence relation- Formulation problems and examples, Second order linear recurrence relations with constant coefficients- Homogeneous and Non homogeneous.",
+    "extended": "",
+    "topics": [
+     "Fundamental Principles of Counting and CombinatoricsThe Rule of Sum and Product",
+     "Permutations",
+     "Combinations",
+     "Principle of Inclusion and Exclusion",
+     "Derangements",
+     "The Binomial Theorem",
+     "Combinations with repetition.Recursive Definitions",
+     "Recurrence Relations Recursive definition",
+     "First order linear recurrence relation- Formulation problems and examples"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Fundamentals of LogicBasic Connectives and Truth Tables, Tautologies, Logical Equivalence: The laws of logic, Logical Implications, Rules of inference. Open Statement, Quantifiers, Definition and the use of Quantifiers, Definitions, and the proofs of theorems.",
+    "extended": "",
+    "topics": [
+     "Fundamentals of LogicBasic Connectives and Truth Tables",
+     "Tautologies",
+     "Logical Equivalence",
+     "The laws of logic",
+     "Logical Implications",
+     "Rules of inference",
+     "Open Statement",
+     "Quantifiers",
+     "Definition and the use of Quantifiers",
+     "Definitions",
+     "and the proofs of theorems"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Relations Properties of relations, Composition of Relations, Partial Orders, Hasse Diagrams, Equivalence Relations, and Partitions. Functions Functions-plain, One-to-one, onto functions, Stirling numbers of the second kind, Function composition and Inverse function, Growth of function.",
+    "extended": "",
+    "topics": [
+     "Relations Properties of relations",
+     "Composition of Relations",
+     "Partial Orders",
+     "Hasse Diagrams",
+     "Equivalence Relations",
+     "and Partitions",
+     "Functions Functions-plain",
+     "One-to-one",
+     "onto functions",
+     "Stirling numbers of the second kind",
+     "Function composition and Inverse function",
+     "Growth of function"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Groups theoryDefinition, Examples and Elementary properties, Abelian groups, Homomorphism isomorphism, cyclic groups, cosets and Lagrange\u2019s theorem.Coding TheoryElementary coding theory, the hamming metric, the parity-Check and Generator Matrices.",
+    "extended": "",
+    "topics": [
+     "Groups theoryDefinition",
+     "Examples and Elementary properties",
+     "Abelian groups",
+     "Homomorphism isomorphism",
+     "cyclic groups",
+     "cosets and Lagrange\u2019s theorem.Coding TheoryElementary coding theory",
+     "the hamming metric",
+     "the parity-Check and Generator Matrices"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Groups theory Definition, Examples and Elementary properties, Abelian groups, Homomorphism isomorphism, cyclic groups, cosets and Lagrange\u2019s theorem.Coding Theory Elementary coding theory, the hamming metric, the parity-Check and Generator Matrices.",
+    "extended": "",
+    "topics": [
+     "Groups theory Definition",
+     "Examples and Elementary properties",
+     "Abelian groups",
+     "Homomorphism isomorphism",
+     "cyclic groups",
+     "cosets and Lagrange\u2019s theorem.Coding Theory Elementary coding theory",
+     "the hamming metric",
+     "the parity-Check and Generator Matrices"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CD343AI",
+  "title": "Design and Analysis of Algorithms",
+  "short": "DAA",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction: Notion of Algorithm, Fundamentals of Algorithmic Problem Solving, Fundamentals of the Analysis of Algorithmic Efficiency: Analysis Framework, Asymptotic Notations and Basic Efficiency Classes, Mathematical Analysis of Non-recursive and Recursive Algorithm.Brute Force: Selection Sort and Bubble Sort. Naive String Matching, Travelling Salesperson Problem",
+    "extended": "",
+    "topics": [
+     "Introduction",
+     "Notion of Algorithm",
+     "Fundamentals of Algorithmic Problem Solving",
+     "Fundamentals of the Analysis of Algorithmic Efficiency",
+     "Analysis Framework",
+     "Asymptotic Notations and Basic Efficiency Classes",
+     "Mathematical Analysis of Non-recursive and Recursive Algorithm.Brute Force",
+     "Selection Sort and Bubble Sort",
+     "Naive String Matching",
+     "Travelling Salesperson Problem"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Divide and Conquer: Merge sort, Quicksort, Multiplication of Long Integers, Strassens Matrix Multiplication. Decrease and Conquer: Insertion Sort, Depth First Search, Breadth First Search, Topological Sorting, Application of DFS and BFS.",
+    "extended": "",
+    "topics": [
+     "Divide and Conquer",
+     "Merge sort",
+     "Quicksort",
+     "Multiplication of Long Integers",
+     "Strassens Matrix Multiplication",
+     "Decrease and Conquer",
+     "Insertion Sort",
+     "Depth First Search",
+     "Breadth First Search",
+     "Topological Sorting",
+     "Application of DFS and BFS"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Transform and Conquer: Presorting, Heapsort, Problem reduction.Space and Time Tradeoffs:Sorting by Counting, Input Enhancement in String Matching: Horspools and Boyer-Moore algorithm.",
+    "extended": "",
+    "topics": [
+     "Transform and Conquer",
+     "Presorting",
+     "Heapsort",
+     "Problem reduction.Space and Time Tradeoffs",
+     "Sorting by Counting",
+     "Input Enhancement in String Matching",
+     "Horspools and Boyer-Moore algorithm"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Dynamic Programming: Computing a Binomial Coefficient, Warshalls and Floyds Algorithms, 0/1 Knapsack Problem and Memory Functions.Greedy Technique: Prims Algorithm, Kruskal\u2019s Algorithm, Dijkstras Algorithm, Huffman Trees and codes, Fractional Knapsack Problem.",
+    "extended": "",
+    "topics": [
+     "Dynamic Programming",
+     "Computing a Binomial Coefficient",
+     "Warshalls and Floyds Algorithms",
+     "0/1 Knapsack Problem and Memory Functions.Greedy Technique",
+     "Prims Algorithm",
+     "Kruskal\u2019s Algorithm",
+     "Dijkstras Algorithm",
+     "Huffman Trees and codes",
+     "Fractional Knapsack Problem"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Backtracking: N-Queens Problem, Sum of Subset Problem.Branch-and-Bound: Travelling Salesperson Problem, Assignment Problem Decision Trees: Decision Trees for Sorting NP and NPComplete Problems: Basic Concepts, Non- Deterministic Algorithms, P, NP, NP Complete, and NP-Hard classes",
+    "extended": "",
+    "topics": [
+     "Backtracking",
+     "N-Queens Problem",
+     "Sum of Subset Problem.Branch-and-Bound",
+     "Travelling Salesperson Problem",
+     "Assignment Problem Decision Trees",
+     "Decision Trees for Sorting NP and NPComplete Problems",
+     "Basic Concepts",
+     "Non- Deterministic Algorithms",
+     "NP Complete",
+     "and NP-Hard classes"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS345AI",
+  "title": "Embedded Systems, IoT and Edge AI",
+  "short": "IOT",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to Embedded Computing Architectures Introduction to Computing Architectures: CISC and RISC Instruction set architecture, Harvard and Von Neumann architecture, Microprocessors and Microcontrollers, GPU v/s CPU, Systemon-chip (SoC) concepts and Emerging Architectures - Open Instruction Set Architecture - RISC-V, AI inference accelerators & Neural Processing Units (NPUs). Embedded systems: Concepts, Classification, Power management & Low-power designs ARM Architecture: ARM architecture overview of Cortex-A, Cortex-R and Cortex-M series. ARM Cortex-M \u2013 Architecture, Programmer\u2019s Model, Memory system and memory map, Low-power modes, Overview of Instruction Set and Assembly programming examples.",
+    "extended": "",
+    "topics": [
+     "CISC and RISC Instruction set architecture",
+     "Harvard and Von Neumann architecture",
+     "Microprocessors and Microcontrollers",
+     "GPU v/s CPU",
+     "AI inference accelerators & Neural Processing Units (NPUs)",
+     "Embedded systems",
+     "Concepts",
+     "Classification",
+     "Power management & Low-power designs ARM Architecture",
+     "ARM architecture overview of Cortex-A",
+     "Cortex-R and Cortex-M series",
+     "ARM Cortex-M \u2013 Architecture",
+     "Programmer\u2019s Model",
+     "Memory system and memory map",
+     "Low-power modes",
+     "Overview of Instruction Set and Assembly programming examples"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Embedded System Design using ARM Micro-controllers ARM Cortex-M3/M4/M7based microcontroller Internal Architecture, Memory Organization and Features. Software/Hardware Tools used for embedded application development.Digital Interfacing: General Purpose Input Output (GPIO)- Configuration and programming, Interfacing LEDs, switches/push buttons, seven segment displays, Matrix Keypad, Stepper motor, Relay, Opto-isolators and other digital sensors Analog Interfacing: Analog-to-Digital Converter (ADC) - Principle of operation, Resolution and sampling rate, Programming ADC. Interfacing and programming analog sensors. Digital-to-Analog Converter (DAC) Principle, Programming DAC for waveform generation (Note: Programs using embedded C / RUST )",
+    "extended": "",
+    "topics": [
+     "Memory Organization and Features",
+     "General Purpose Input Output (GPIO)- Configuration and programming",
+     "Interfacing LEDs",
+     "switches/push buttons",
+     "seven segment displays",
+     "Matrix Keypad",
+     "Stepper motor",
+     "Relay",
+     "Opto-isolators and other digital sensors Analog Interfacing",
+     "Analog-to-Digital Converter (ADC) - Principle of operation",
+     "Resolution and sampling rate",
+     "Programming ADC",
+     "Interfacing and programming analog sensors",
+     "Digital-to-Analog Converter (DAC) Principle",
+     "Programming DAC for waveform generation (Note",
+     "Programs using embedded C / RUST )"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Interrupts, Timers, PWM & Embedded Serial protocols Interrupts Interrupt concepts and classification, External and internal interrupts, Nested Vectored Interrupt Controller (NVIC) in Cortex-M cores, Interrupt vector table, Priority levels and pre-emption, Programming interrupt service routines.Timers: Timer operation and modes, Input capture and output compare, programming timers and writing Delay programs Pulse Width Modulation (PWM): Principles, Programming PWM for waveform Generation, control applications -LED brightness / DC Motor speed /Servo Motor angle. Embedded Serial Protocols: Basics of serial communication, Synchronous and Asynchronous communication. UART/USART, MODBUS, I2C, SPI, CAN: Architecture,Working, and Applications.(Note: Programs using embedded C / RUST )",
+    "extended": "",
+    "topics": [
+     "Interrupts",
+     "Timers",
+     "External and internal interrupts",
+     "Nested Vectored Interrupt Controller (NVIC) in Cortex-M cores",
+     "Interrupt vector table",
+     "Priority levels and pre-emption",
+     "Programming interrupt service routines.Timers",
+     "Timer operation and modes",
+     "Input capture and output compare",
+     "programming timers and writing Delay programs Pulse Width Modulation (PWM)",
+     "Principles",
+     "Programming PWM for waveform Generation",
+     "control applications -LED brightness / DC Motor speed /Servo Motor angle",
+     "Embedded Serial Protocols",
+     "Basics of serial communication",
+     "Synchronous and Asynchronous communication",
+     "UART/USART",
+     "MODBUS",
+     "I2C",
+     "SPI",
+     "CAN",
+     "Architecture,Working",
+     "and Applications.(Note",
+     "Programs using embedded C / RUST )"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Internet Of Things (IoT) \u2013 Introduction, Building blocks & Protocols IoT Concepts Definition & Characteristics of IOT, Physical Design of IOT, Logical Design of IOT, IOT Enabling technologies, Levels of IOT deployment.IoT Protocols: IoT Networking paradigm, Protocol stack: MQTT, CoAP, HTTP, WebSocket ; Overview Wireless technologies: Wi-Fi, BLE, LoRa, Zigbee.IoT Use cases: Real-world IoT applications (smart cities, agriculture, healthcare)",
+    "extended": "",
+    "topics": [
+     "Internet Of Things (IoT) \u2013 Introduction",
+     "Building blocks & Protocols IoT Concepts Definition & Characteristics of IOT",
+     "Physical Design of IOT",
+     "Logical Design of IOT",
+     "IOT Enabling technologies",
+     "Levels of IOT deployment.IoT Protocols",
+     "IoT Networking paradigm",
+     "Protocol stack",
+     "MQTT",
+     "CoAP",
+     "HTTP",
+     "WebSocket",
+     "Overview Wireless technologies",
+     "Wi-Fi",
+     "BLE",
+     "LoRa",
+     "Zigbee.IoT Use cases",
+     "Real-world IoT applications (smart cities",
+     "agriculture",
+     "healthcare)"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "IoT Data Management, Cloud Platforms & Edge AI IoT Data Management: Data acquisition and pre-processing, Time-series data handling, Message brokers; Event processing and real-time monitoring; Data Storage, visualization, and dash boards.IoT Cloud Platforms: Cloud platforms for IoT (ThingWork,AWS,Azure,Google Cloud) IOT Device Life cycle Management: Device provision, OTA ; Mobile Applications and IoT Dashboards - Mobile-based monitoring and control, Web and mobile dashboard integration. Basics of IoT data analytics (classification, regression, anomaly detection).Emerging IoT Technologies: Digital twins, IoT in Industry 4.0, AI at the Edge, Edge vs cloud communications, Edge\u2013Cloud Collaborative Architectures.",
+    "extended": "",
+    "topics": [
+     "IoT Data Management",
+     "Cloud Platforms & Edge AI IoT Data Management",
+     "Data acquisition and pre-processing",
+     "Time-series data handling",
+     "Message brokers",
+     "Event processing and real-time monitoring",
+     "Data Storage",
+     "visualization",
+     "and dash boards.IoT Cloud Platforms",
+     "Device provision",
+     "OTA",
+     "Mobile Applications and IoT Dashboards - Mobile-based monitoring and control",
+     "Web and mobile dashboard integration",
+     "Basics of IoT data analytics (classification",
+     "regression",
+     "anomaly detection).Emerging IoT Technologies",
+     "Digital twins",
+     "IoT in Industry 4.0",
+     "AI at the Edge",
+     "Edge vs cloud communications",
+     "Edge\u2013Cloud Collaborative Architectures"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS246AT",
+  "title": "Computer Networks",
+  "short": "CN",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to Networks: What Is the Internet? , The Network Edge, The Network Core, Delay, Loss, and Throughput in Packet-Switched Networks: Overview of Delay in Packet-Switched Networks, Throughput in Computer Networks.Protocol Layers and Their Service Models. Application Layer: Principles of Network Applications, The Web and HTTP, Electronic Mail in the Internet, DNS\u2014The Internet\u2019s Directory Service.",
+    "extended": "",
+    "topics": [
+     "Introduction to Networks",
+     "What Is the Internet?",
+     "The Network Edge",
+     "The Network Core",
+     "Delay",
+     "Loss",
+     "and Throughput in Packet-Switched Networks",
+     "Overview of Delay in Packet-Switched Networks",
+     "Throughput in Computer Networks.Protocol Layers and Their Service Models",
+     "Application Layer",
+     "Principles of Network Applications",
+     "The Web and HTTP",
+     "Electronic Mail in the Internet",
+     "DNS\u2014The Internet\u2019s Directory Service"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Transport Layer: Introduction and Transport-Layer Services: Relationship Between Transport and Network Layers, Overview of the Transport Layer in the Internet. Connectionless Transport: UDP- UDP Segment Structure, UDP Checksum. Principles of Reliable Data Transfer: Building a Reliable Data Transfer Protocol, Pipelined Reliable Data Transfer Protocols, Go-Back-N (GBN), Selective Repeat (SR). Connection-Oriented Transport: TCP, TCP Congestion Control.",
+    "extended": "",
+    "topics": [
+     "Transport Layer",
+     "Introduction and Transport-Layer Services",
+     "Relationship Between Transport and Network Layers",
+     "Overview of the Transport Layer in the Internet",
+     "Connectionless Transport",
+     "UDP- UDP Segment Structure",
+     "UDP Checksum",
+     "Principles of Reliable Data Transfer",
+     "Building a Reliable Data Transfer Protocol",
+     "Pipelined Reliable Data Transfer Protocols",
+     "Go-Back-N (GBN)",
+     "Selective Repeat (SR)",
+     "Connection-Oriented Transport",
+     "TCP",
+     "TCP Congestion Control"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "The Network Layer - Data Plane: Overview of Network Layer: Forwarding and Routing: The Network Data and Control Planes,Network Service Models. What\u2019s Inside a Router?: Input Port Processing and Destination-Based Forwarding, Switching,Output Port Processing, Where Does Queuing Occur? Packet Scheduling. The Internet Protocol (IP): IPv4, Addressing, IPv6, and More: IPv4 Datagram Format, IPv4 Datagram Fragmentation, IPv4 Addressing, Network Address Translation (NAT), IPv6.",
+    "extended": "",
+    "topics": [
+     "The Network Layer - Data Plane",
+     "Overview of Network Layer",
+     "Forwarding and Routing",
+     "The Network Data and Control Planes,Network Service Models",
+     "What\u2019s Inside a Router?",
+     "Input Port Processing and Destination-Based Forwarding",
+     "Switching,Output Port Processing",
+     "Where Does Queuing Occur? Packet Scheduling",
+     "The Internet Protocol (IP)",
+     "IPv4",
+     "Addressing",
+     "IPv6",
+     "and More",
+     "IPv4 Datagram Format",
+     "IPv4 Datagram Fragmentation",
+     "IPv4 Addressing",
+     "Network Address Translation (NAT)",
+     "IPv6"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "The Network Layer - Control Plane:Introduction, Routing Algorithms: The Link-State (LS) Routing Algorithm, The Distance-Vector (DV) Routing Algorithm. Intra-AS Routing in the Internet: OSPF. Routing Among the ISPs: BGP, The Role of BGP, Advertising BGP Route Information, Determining the Best Routes, IP-Anycast, Routing Policy, Putting the Pieces Together: Obtaining Internet Presence.",
+    "extended": "",
+    "topics": [
+     "The Network Layer - Control Plane",
+     "Introduction",
+     "Routing Algorithms",
+     "The Link-State (LS) Routing Algorithm",
+     "The Distance-Vector (DV) Routing Algorithm",
+     "Intra-AS Routing in the Internet",
+     "OSPF",
+     "Routing Among the ISPs",
+     "BGP",
+     "The Role of BGP",
+     "Advertising BGP Route Information",
+     "Determining the Best Routes",
+     "IP-Anycast",
+     "Routing Policy",
+     "Putting the Pieces Together",
+     "Obtaining Internet Presence"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "The Link Layer and LANs: Introduction to the Link Layer, Error-Detection and -Correction Techniques. Switched Local Area Networks: Link-Layer Addressing and ARP, Ethernet, Link-Layer Switches, Virtual Local Area Networks (VLANs). Link Virtualization: A Network as a Link Layer, Multiprotocol Label Switching (MPLS), VXLANS: Ethernet over IP. Retrospective: A Day in the Life of a Web Page Request.",
+    "extended": "",
+    "topics": [
+     "The Link Layer and LANs",
+     "Introduction to the Link Layer",
+     "Error-Detection and -Correction Techniques",
+     "Switched Local Area Networks",
+     "Link-Layer Addressing and ARP",
+     "Ethernet",
+     "Link-Layer Switches",
+     "Virtual Local Area Networks (VLANs)",
+     "Link Virtualization",
+     "A Network as a Link Layer",
+     "Multiprotocol Label Switching (MPLS)",
+     "VXLANS",
+     "Ethernet over IP",
+     "Retrospective",
+     "A Day in the Life of a Web Page Request"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CY248ATA",
+  "title": "Vulnerability Assessment & Penetration Testing (Elective)",
+  "short": "CY248ATA",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to Vulnerability Assessment & Penetration Testing: Why you need to understand your enemy\u2019s tactics, recognizing the gray areas in security, Vulnerability Assessment and Penetration Testing. Penetration Testing and Tools: Social Engineering Attacks: How a social engineering attack works, conducting a social engineering attack, common attacks used in penetration testing, preparing yourself for face-to-face attacks, defending against social engineering attacks.",
+    "extended": "",
+    "topics": [
+     "Introduction to Vulnerability Assessment & Penetration Testing",
+     "Why you need to understand your enemy\u2019s tactics",
+     "recognizing the gray areas in security",
+     "Vulnerability Assessment and Penetration Testing",
+     "Penetration Testing and Tools",
+     "Social Engineering Attacks",
+     "How a social engineering attack works",
+     "conducting a social engineering attack",
+     "common attacks used in penetration testing",
+     "preparing yourself for face-to-face attacks",
+     "defending against social engineering attacks"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Physical Penetration Attacks: Why a physical penetration is important, conducting a physical penetration, Common ways into a building, Defending against physical penetrations. Insider Attacks: Conducting an insider attack, Defending against insider attacks. Metasploit: The Big Picture, Getting Metasploit, Using the Metasploit Console to Launch Exploits, Exploiting Clients Side Vulnerabilities with Metasploit, Penetration Testing with Metasploit\u2019s Meterpreter, Automating and Scripting Metasploit, Going Further with Metasploit",
+    "extended": "",
+    "topics": [
+     "Physical Penetration Attacks",
+     "Why a physical penetration is important",
+     "conducting a physical penetration",
+     "Common ways into a building",
+     "Defending against physical penetrations",
+     "Insider Attacks",
+     "Conducting an insider attack",
+     "Defending against insider attacks",
+     "Metasploit",
+     "The Big Picture",
+     "Getting Metasploit",
+     "Using the Metasploit Console to Launch Exploits",
+     "Exploiting Clients Side Vulnerabilities with Metasploit",
+     "Penetration Testing with Metasploit\u2019s Meterpreter",
+     "Automating and Scripting Metasploit",
+     "Going Further with Metasploit"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Managing a Penetration Test: Planning a penetration test, structuring a penetration test, execution of a penetration test, information sharing during a penetration test, reporting the results of a Penetration Test. Basic Linux Exploits: Stack Operations, Buffer Overflows, Local Buffer Overflow Exploits, Exploit Development Process. Windows Exploits: Compiling and Debugging Windows Programs, Writing Windows Exploits, Understanding Structured Exception Handling (SEH), Understanding Windows Memory Protections (XPSP3, Vista 7 and Server2008), By passing Windows Memory Protections.",
+    "extended": "",
+    "topics": [
+     "Managing a Penetration Test",
+     "Planning a penetration test",
+     "structuring a penetration test",
+     "execution of a penetration test",
+     "information sharing during a penetration test",
+     "reporting the results of a Penetration Test",
+     "Basic Linux Exploits",
+     "Stack Operations",
+     "Buffer Overflows",
+     "Local Buffer Overflow Exploits",
+     "Exploit Development Process",
+     "Windows Exploits",
+     "Compiling and Debugging Windows Programs",
+     "Writing Windows Exploits",
+     "Understanding Structured Exception Handling (SEH)",
+     "Understanding Windows Memory Protections (XPSP3",
+     "Vista 7 and Server2008)",
+     "By passing Windows Memory Protections"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Web Application Security Vulnerabilities: Overview of top web application security vulnerabilities, Injection vulnerabilities, cross-Site scripting vulnerabilities, the rest of the OWASP Top Ten SQL Injection vulnerabilities, Cross-site scripting vulnerabilities. Vulnerability Analysis: Passive Analysis, Source Code Analysis, Binary Analysis. Client-Side Browser Exploits: client- side exploits and latest trends, finding new browser-based vulnerabilities heap spray to exploit, protecting yourself from client-side exploit.",
+    "extended": "",
+    "topics": [
+     "Web Application Security Vulnerabilities",
+     "Overview of top web application security vulnerabilities",
+     "Injection vulnerabilities",
+     "cross-Site scripting vulnerabilities",
+     "the rest of the OWASP Top Ten SQL Injection vulnerabilities",
+     "Cross-site scripting vulnerabilities",
+     "Vulnerability Analysis",
+     "Passive Analysis",
+     "Source Code Analysis",
+     "Binary Analysis",
+     "Client-Side Browser Exploits",
+     "client- side exploits and latest trends",
+     "finding new browser-based vulnerabilities heap spray to exploit",
+     "protecting yourself from client-side exploit"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Malware Threats and Analysis: Different types of malware (Trojan, virus, worms, etc.), APT and fileless malware, Collecting Malware and Initial Analysis: Malware, Latest Trends in Honeynet Technology, Catching Malware: Setting the Trap, Initial Analysis of Malware, procedure, and malware countermeasures.Hacking Malware: Trends in Malware, De-obfuscating Malware, Reverse Engineering Malware.",
+    "extended": "",
+    "topics": [
+     "Malware Threats and Analysis",
+     "Different types of malware (Trojan",
+     "virus",
+     "worms",
+     "etc.)",
+     "APT and fileless malware",
+     "Collecting Malware and Initial Analysis",
+     "Malware",
+     "Latest Trends in Honeynet Technology",
+     "Catching Malware",
+     "Setting the Trap",
+     "Initial Analysis of Malware",
+     "procedure",
+     "and malware countermeasures.Hacking Malware",
+     "Trends in Malware",
+     "De-obfuscating Malware",
+     "Reverse Engineering Malware"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CY248ATB",
+  "title": "Cybersecurity & Data Protection (Elective)",
+  "short": "CY248ATB",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Fundamentals of Cybersecurity and Data Protection: Cybersecurity landscape, evolving threats, trends and governance policies, Confidentiality, Integrity, Availability (CIA Triad), Data as the new oil: Data as an economic and strategic asset, Types of data: structured, unstructured, sensitive, Backup, replication, and archiving concepts, Introduction to cyber resilience.",
+    "extended": "",
+    "topics": [
+     "Fundamentals of Cybersecurity and Data Protection",
+     "Cybersecurity landscape",
+     "evolving threats",
+     "trends and governance policies",
+     "Confidentiality",
+     "Integrity",
+     "Availability (CIA Triad)",
+     "Data as the new oil",
+     "Data as an economic and strategic asset",
+     "Types of data",
+     "structured",
+     "unstructured",
+     "sensitive",
+     "Backup",
+     "replication",
+     "and archiving concepts",
+     "Introduction to cyber resilience"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Data Privacy, Consumer Protection and Compliance: Principles of data privacy and protection, Consumer data rights and responsibilities, Overview of global and Indian regulations (GDPR, HIPAA, DPDP Act), Data breaches and regulatory consequences, Ethical responsibilities of DevSecOps professionals, Role of DevSecOps professionals in enterprises: Incident leadership and crisis communication, Decision-making during cyber incidents, Cyber insurance and risk management",
+    "extended": "",
+    "topics": [
+     "Data Privacy",
+     "Consumer Protection and Compliance",
+     "Principles of data privacy and protection",
+     "Consumer data rights and responsibilities",
+     "Overview of global and Indian regulations (GDPR",
+     "HIPAA",
+     "DPDP Act)",
+     "Data breaches and regulatory consequences",
+     "Ethical responsibilities of DevSecOps professionals",
+     "Role of DevSecOps professionals in enterprises",
+     "Incident leadership and crisis communication",
+     "Decision-making during cyber incidents",
+     "Cyber insurance and risk management"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Data Security Posture Management (DSPM) & Privacy Engineering: New Unit replacing ransomware theory), Introduction to Data Security Posture Management (DSPM), Understanding data sprawl across cloud, SaaS, and on-prem environments, Data discovery, classification, and labeling fundamentals, Sensitive data exposure risks and remediation strategies, Privacy by Design and Security by Design principles, Introduction to platforms like Securiti.ai (conceptual & architectural view), AI, automation, and policy orchestration in data governance, Data lifecycle management: creation to deletion.",
+    "extended": "",
+    "topics": [
+     "Data Security Posture Management (DSPM) & Privacy Engineering",
+     "New Unit replacing ransomware theory)",
+     "Introduction to Data Security Posture Management (DSPM)",
+     "Understanding data sprawl across cloud",
+     "SaaS",
+     "and on-prem environments",
+     "Data discovery",
+     "classification",
+     "and labeling fundamentals",
+     "Sensitive data exposure risks and remediation strategies",
+     "Privacy by Design and Security by Design principles",
+     "Introduction to platforms like Securiti.ai (conceptual & architectural view)",
+     "automation",
+     "and policy orchestration in data governance",
+     "Data lifecycle management",
+     "creation to deletion"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "DevSecOps Foundations and Secure Pipelines: DevOps vs DevSecOps, Shift-left security principles, Secure CI/CD pipelines, Static and dynamic security testing, Secrets management and access control, Infrastructure as Code (IaC) security basics",
+    "extended": "",
+    "topics": [
+     "DevSecOps Foundations and Secure Pipelines",
+     "DevOps vs DevSecOps",
+     "Shift-left security principles",
+     "Secure CI/CD pipelines",
+     "Static and dynamic security testing",
+     "Secrets management and access control",
+     "Infrastructure as Code (IaC) security basics"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Cybersecurity Architecture and Economics: Cyber resilience architecture design, Cloud, hybrid, and on-prem security considerations, Cybersecurity pricing and licensing models, CapEx vs OpEx decision-making, Cost of downtime and business impact analysis, ROI of cyber resilience investments",
+    "extended": "",
+    "topics": [
+     "Cybersecurity Architecture and Economics",
+     "Cyber resilience architecture design",
+     "Cloud",
+     "hybrid",
+     "and on-prem security considerations",
+     "Cybersecurity pricing and licensing models",
+     "CapEx vs OpEx decision-making",
+     "Cost of downtime and business impact analysis",
+     "ROI of cyber resilience investments"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS248ATD",
+  "title": "Natural Language Processing (Elective)",
+  "short": "CS248ATD",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to NLP: NLP in the Real-world, NLP Tasks, what is Language: Building Blocks of Language, Why NLP is Challenging, Machine Learning, Deep Learning, and NLP: An Overview, Approaches to NLP: Heuristic based NLP, Machine Learning for NLP, Deep Learning for NLP, Why Deep Learning is not Yet the Silver Bullet for NLP, An NLP Walkthrough: Conversational Agents NLP Pipeline: Data Acquisition, Text Extraction and Cleanup: HTML Parsing and Cleanup, Unicode Normalization, Spelling Correction, System-Specific Error Correction, Pre-Processing: Preliminaries, Frequent Steps, Other Pre-Processing Steps",
+    "extended": "",
+    "topics": [
+     "Introduction to NLP",
+     "NLP in the Real-world",
+     "NLP Tasks",
+     "what is Language",
+     "Building Blocks of Language",
+     "Why NLP is Challenging",
+     "Machine Learning",
+     "Deep Learning",
+     "and NLP",
+     "An Overview",
+     "Approaches to NLP",
+     "Heuristic based NLP",
+     "Machine Learning for NLP",
+     "Deep Learning for NLP",
+     "Why Deep Learning is not Yet the Silver Bullet for NLP",
+     "An NLP Walkthrough",
+     "Conversational Agents NLP Pipeline",
+     "Data Acquisition",
+     "Text Extraction and Cleanup",
+     "HTML Parsing and Cleanup",
+     "Unicode Normalization",
+     "Spelling Correction",
+     "System-Specific Error Correction",
+     "Pre-Processing",
+     "Preliminaries",
+     "Frequent Steps",
+     "Other Pre-Processing Steps"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Accessing Text Corpora Accessing Text Corpora, Brown Corpus, Loading your own corpus, Annotated text corpus, Conditional Frequency Distributions, WordNet.Processing Raw Text : Regular Expressions for Detecting Word Patterns, Useful Applications of Regular Expressions, Normalizing Text ,Regular Expressions for Tokenizing Text Extracting Information from the text :Information Extraction, Chunking, Developing, Named Entity Recognition, Term weighting, Inverse document frequency",
+    "extended": "",
+    "topics": [
+     "Accessing Text Corpora Accessing Text Corpora",
+     "Brown Corpus",
+     "Loading your own corpus",
+     "Annotated text corpus",
+     "Conditional Frequency Distributions",
+     "WordNet.Processing Raw Text",
+     "Regular Expressions for Detecting Word Patterns",
+     "Useful Applications of Regular Expressions",
+     "Information Extraction",
+     "Chunking",
+     "Developing",
+     "Named Entity Recognition",
+     "Term weighting",
+     "Inverse document frequency"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Analyzing Sentence Structure: Some Grammatical Dilemmas, Whats the Use of Syntax, Context-Free Grammar, Parsing with Context-Free Grammar. Analyzing the Meaning of words and Sentences : The semantics of English sentences, Representing Meaning, Semantic Analysis, Lexical semantics, Word- sense disambiguation.",
+    "extended": "",
+    "topics": [
+     "Analyzing Sentence Structure",
+     "Some Grammatical Dilemmas",
+     "Whats the Use of Syntax",
+     "Context-Free Grammar",
+     "Parsing with Context-Free Grammar",
+     "Analyzing the Meaning of words and Sentences",
+     "The semantics of English sentences",
+     "Representing Meaning",
+     "Semantic Analysis",
+     "Lexical semantics",
+     "Word- sense disambiguation"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Transformers BasicsThe Encoder-Decoder Framework, Attention Mechanisms, Transfer Learning in NLP, Hugging Face Transformers: Bridging the Gap, A Tour of Transformer Applications: Text Classification, Named Entity Recognition, Question Answering, Summarization, Translation, Text Generation, The Hugging Face Ecosystem: The Hugging Face Hub, Hugging Face Tokenizers, Hugging Face Datasets, Hugging Face Accelerate, Main Challenges with Transformers. Text Classification The Dataset: A First Look at Hugging Face Datasets, From Datasets to Data Frames, looking at the Class Distribution, How Long Are Our Tweets? From Text to Tokens: Character Tokenization, Word Tokenization, Subword Tokenization, Tokenizing the Whole Dataset, Training a Text Classifier: Transformers as Feature Extractors Fine-Tuning Transformers",
+    "extended": "",
+    "topics": [
+     "Transformers BasicsThe Encoder-Decoder Framework",
+     "Attention Mechanisms",
+     "Transfer Learning in NLP",
+     "Hugging Face Transformers",
+     "Bridging the Gap",
+     "A Tour of Transformer Applications",
+     "Text Classification",
+     "Named Entity Recognition",
+     "Question Answering",
+     "Summarization",
+     "Translation",
+     "Text Generation",
+     "The Hugging Face Ecosystem",
+     "The Hugging Face Hub",
+     "Hugging Face Tokenizers",
+     "Hugging Face Datasets",
+     "Hugging Face Accelerate",
+     "Main Challenges with Transformers",
+     "Text Classification The Dataset",
+     "A First Look at Hugging Face Datasets",
+     "From Datasets to Data Frames",
+     "looking at the Class Distribution",
+     "How Long Are Our Tweets? From Text to Tokens",
+     "Character Tokenization",
+     "Word Tokenization",
+     "Subword Tokenization",
+     "Tokenizing the Whole Dataset",
+     "Training a Text Classifier",
+     "Transformers as Feature Extractors Fine-Tuning Transformers"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "NLP Applications: Machine translation, Basic issues in MT. Statistical translation, Sentiment Analysis, Chat-Bot, Question Answering System, Text Classification, Spell Checking and Market Intelligence.Information Retrieval: Vector space model, term weighting",
+    "extended": "",
+    "topics": [
+     "NLP Applications",
+     "Machine translation",
+     "Basic issues in MT",
+     "Statistical translation",
+     "Sentiment Analysis",
+     "Chat-Bot",
+     "Question Answering System",
+     "Text Classification",
+     "Spell Checking and Market Intelligence.Information Retrieval",
+     "Vector space model",
+     "term weighting"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CD355TBC",
+  "title": "Soft Computing (Elective)",
+  "short": "CD355TBC",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to soft computing:Introduction, Requirement of Soft computing, Major Areas of Soft Computing, Applications of Soft Computing. Introduction to Fuzzy logic: Introduction, Fuzzy membership functions, Operations on Fuzzy sets, Membership value Assignments, Intuition, Inference, Features of the Membership Function.",
+    "extended": "",
+    "topics": [
+     "Introduction to soft computing",
+     "Introduction",
+     "Requirement of Soft computing",
+     "Major Areas of Soft Computing",
+     "Applications of Soft Computing",
+     "Introduction to Fuzzy logic",
+     "Introduction",
+     "Fuzzy membership functions",
+     "Operations on Fuzzy sets",
+     "Membership value Assignments",
+     "Intuition",
+     "Inference",
+     "Features of the Membership Function"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Fuzzy Relations and Defuzzification: Fuzzy Relations, Cardinality of Fuzzy Relations, Operations on Fuzzy Relations, Properties of Fuzzy Relations, Fuzzy Cartesian product and Composition, Fuzzy Tolerance and equivalence Relations. Value Assignments - Cosine Amplitude, Max-min Method Fuzzification and Defuzzification: Fuzzification, defuzzification to crisp sets, Lambdacuts for fuzzy relations, Defuzzification to Scalars",
+    "extended": "",
+    "topics": [
+     "Fuzzy Relations and Defuzzification",
+     "Fuzzy Relations",
+     "Cardinality of Fuzzy Relations",
+     "Operations on Fuzzy Relations",
+     "Properties of Fuzzy Relations",
+     "Fuzzy Cartesian product and Composition",
+     "Fuzzy Tolerance and equivalence Relations",
+     "Value Assignments - Cosine Amplitude",
+     "Max-min Method Fuzzification and Defuzzification",
+     "Fuzzification",
+     "defuzzification to crisp sets",
+     "Lambdacuts for fuzzy relations",
+     "Defuzzification to Scalars"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Fundamentals of Artificial Neural Networks: Introduction, learning & acquisition of knowledge, features of artificial neural networks (ANN), Back Propagation networks, fundamentals of connectionist modelling. Major classes of Neural Networks: Introduction, the multilayer perceptron, radial basis function network, Kohonen\u2019s self-organizing network, the Hopfield network,Industrial and commercial applications of ANN.",
+    "extended": "",
+    "topics": [
+     "Fundamentals of Artificial Neural Networks",
+     "Introduction",
+     "learning & acquisition of knowledge",
+     "features of artificial neural networks (ANN)",
+     "Back Propagation networks",
+     "fundamentals of connectionist modelling",
+     "Major classes of Neural Networks",
+     "Introduction",
+     "the multilayer perceptron",
+     "radial basis function network",
+     "Kohonen\u2019s self-organizing network",
+     "the Hopfield network,Industrial and commercial applications of ANN"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Evolutionary computing: Introduction, overview of evolutionary computing, genetic algorithms (GA) and optimization, the schema theorem, GA operators, Problem solving using GA, Integration of GA with neural networks, integration of GA with fuzzy logic, known issues in GA, Population based incremental learning, Applications of Genetic Algorithm; Hybrid Systems, Evolutionary strategies, ES applications.",
+    "extended": "",
+    "topics": [
+     "Evolutionary computing",
+     "Introduction",
+     "overview of evolutionary computing",
+     "genetic algorithms (GA) and optimization",
+     "the schema theorem",
+     "GA operators",
+     "Problem solving using GA",
+     "Integration of GA with neural networks",
+     "integration of GA with fuzzy logic",
+     "known issues in GA",
+     "Population based incremental learning",
+     "Applications of Genetic Algorithm",
+     "Hybrid Systems",
+     "Evolutionary strategies",
+     "ES applications"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Tools of soft computing in real world applications:Soft computing tools for solving a class of facilities layout planning problem, mobile position estimation using an RBF network in CDMA cellular systems, learning-based resource optimization in ATM networks. FL in database systems, fuzzy relation data models and its operations.",
+    "extended": "",
+    "topics": [
+     "Tools of soft computing in real world applications",
+     "Soft computing tools for solving a class of facilities layout planning problem",
+     "mobile position estimation using an RBF network in CDMA cellular systems",
+     "learning-based resource optimization in ATM networks",
+     "FL in database systems",
+     "fuzzy relation data models and its operations"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS355TBF",
+  "title": "Linux Kernel Programming (Elective)",
+  "short": "CS355TBF",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to the Linux KernelHistory of Unix, Along Came Linus: Introduction to Linux, Overview of Operating Systems and Kernels, Linux Versus Classic Unix Kernels, Linux Kernel Versions, The Linux Kernel Development Community Process Management The Process, Process Descriptor and the Task Structure, Process Creation, The Linux Implementation of Threads, Process Termination",
+    "extended": "",
+    "topics": [
+     "Introduction to the Linux KernelHistory of Unix",
+     "Along Came Linus",
+     "Introduction to Linux",
+     "Overview of Operating Systems and Kernels",
+     "Linux Versus Classic Unix Kernels",
+     "Linux Kernel Versions",
+     "The Linux Kernel Development Community Process Management The Process",
+     "Process Descriptor and the Task Structure",
+     "Process Creation",
+     "The Linux Implementation of Threads",
+     "Process Termination"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Process Scheduling Multitasking, Linuxs Process Scheduler, Policy, The Linux Scheduling Algorithm, The Linux Scheduling Implementation, Process Selection, Preemption and Context Switching, Real-Time Scheduling Policies, Scheduler-Related System Calls System Calls Communicating with the Kernel, APIs, POSIX, and the C Library, Syscalls, System Call Handler, System Call Implementation, System Call Context",
+    "extended": "",
+    "topics": [
+     "Process Scheduling Multitasking",
+     "Linuxs Process Scheduler",
+     "Policy",
+     "The Linux Scheduling Algorithm",
+     "The Linux Scheduling Implementation",
+     "Process Selection",
+     "Preemption and Context Switching",
+     "Real-Time Scheduling Policies",
+     "Scheduler-Related System Calls System Calls Communicating with the Kernel",
+     "APIs",
+     "POSIX",
+     "and the C Library",
+     "Syscalls",
+     "System Call Handler",
+     "System Call Implementation",
+     "System Call Context"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Interrupts and Interrupt Handlers Interrupts, Interrupt Handlers, Top Halves Versus Bottom Halves, Registering an Interrupt Handler, Writing an Interrupt Handler, Interrupt Context, Implementing Interrupt Handlers,/proc/interrupts, Interrupt Control.Bottom Halves and Deferring work Bottom Halves, A World of Bottom Halves, Softirqs, Tasklets, Work Queues, Which Bottom Half Should I Use",
+    "extended": "",
+    "topics": [
+     "Interrupts and Interrupt Handlers Interrupts",
+     "Interrupt Handlers",
+     "Top Halves Versus Bottom Halves",
+     "Registering an Interrupt Handler",
+     "Writing an Interrupt Handler",
+     "Interrupt Context",
+     "Implementing Interrupt Handlers,/proc/interrupts",
+     "Interrupt Control.Bottom Halves and Deferring work Bottom Halves",
+     "A World of Bottom Halves",
+     "Softirqs",
+     "Tasklets",
+     "Work Queues",
+     "Which Bottom Half Should I Use"
+    ]
+   },
+   {
+    "unit": "IV",
+    "core": "Memory ManagementPages, Zones, Getting Pages, kmalloc() , vmalloc() , Slab Layer, Statically Allocating on the Stack, High Memory Mappings, Per-CPU Allocations, The New percpu Interface, Reasons for Using Per-CPU Data, Picking an Allocation Method. The virtual File System Common Filesystem Interface, Filesystem Abstraction Layer, Unix Filesystems",
+    "extended": "",
+    "topics": [
+     "Memory ManagementPages",
+     "Zones",
+     "Getting Pages",
+     "kmalloc()",
+     "vmalloc()",
+     "Slab Layer",
+     "Statically Allocating on the Stack",
+     "High Memory Mappings",
+     "Per-CPU Allocations",
+     "The New percpu Interface",
+     "Reasons for Using Per-CPU Data",
+     "Picking an Allocation Method",
+     "The virtual File System Common Filesystem Interface",
+     "Filesystem Abstraction Layer",
+     "Unix Filesystems"
+    ]
+   },
+   {
+    "unit": "V",
+    "core": "Kernel Synchronization MethodsAtomic Operations, Spin Locks, Reader-Writer Spin Locks, Semaphores, Reader-Writer Semaphores,Mutexes, Completion Variables, BKL: The Big Kernel Lock Devices and ModulesDevice types, Modules.",
+    "extended": "",
+    "topics": [
+     "Kernel Synchronization MethodsAtomic Operations",
+     "Spin Locks",
+     "Reader-Writer Spin Locks",
+     "Semaphores",
+     "Reader-Writer Semaphores,Mutexes",
+     "Completion Variables",
+     "BKL",
+     "The Big Kernel Lock Devices and ModulesDevice types",
+     "Modules"
+    ]
+   }
+  ]
+ },
+ {
+  "code": "CS139AT",
+  "title": "Bridge Course C Programming",
+  "short": "BRIDGE C",
+  "sem": 4,
+  "units": [
+   {
+    "unit": "I",
+    "core": "Introduction to Programming: Introduction to Computer Software, Classification of Computer Software, Programming Languages, Generation of Programming Languages,Problem-solving using Algorithms and Flowcharts. Introduction to C: Introduction,structure of a C program, Writing the first program, Files used in a C program. Compiling and executing C Programs using comments, C Tokens, Character set in C, Keywords,Identifiers, Basic Data Types in C, Variables, Constants, I/O statements in C. Types of errors in C.",
+    "extended": "",
+    "topics": [
+     "Introduction to Programming",
+     "Introduction to Computer Software",
+     "Classification of Computer Software",
+     "Programming Languages",
+     "Introduction to C",
+     "Introduction,structure of a C program",
+     "Writing the first program",
+     "Files used in a C program",
+     "Compiling and executing C Programs using comments",
+     "C Tokens",
+     "Character set in C",
+     "Keywords,Identifiers",
+     "Basic Data Types in C",
+     "Variables",
+     "Constants",
+     "I/O statements in C",
+     "Types of errors in C"
+    ]
+   },
+   {
+    "unit": "II",
+    "core": "Operators in C: Arithmetic, Relational, Logical, Assignment, Increment and Decrement, Conditional operator, Bitwise, sizeof, and Comma operator. Type conversion and type casting. Decision Control and Looping Statement: Introduction to decision control statements, conditional branching statements, iterative statements, Nested loops, Break and continue statements, goto statements. Arrays: Introduction, Declaration of Arrays, Accessing elements of an array, Storing values in arrays, Operations on 1D Arrays-Traversal, Insertion and Deletion of element in an array. Two dimensional arrays-Operations on two dimensional arrays.",
+    "extended": "",
+    "topics": [
+     "Operators in C",
+     "Arithmetic",
+     "Relational",
+     "Logical",
+     "Assignment",
+     "Increment and Decrement",
+     "Conditional operator",
+     "Bitwise",
+     "sizeof",
+     "and Comma operator",
+     "Type conversion and type casting",
+     "Decision Control and Looping Statement",
+     "Introduction to decision control statements",
+     "conditional branching statements",
+     "iterative statements",
+     "Nested loops",
+     "Break and continue statements",
+     "goto statements",
+     "Arrays",
+     "Introduction",
+     "Declaration of Arrays",
+     "Accessing elements of an array",
+     "Storing values in arrays",
+     "Operations on 1D Arrays-Traversal",
+     "Insertion and Deletion of element in an array",
+     "Two dimensional arrays-Operations on two dimensional arrays"
+    ]
+   },
+   {
+    "unit": "III",
+    "core": "Strings: Introduction, Operations on strings- finding length of a string, converting characters of a string into uppercase and lowercase, concatenating two strings, appending a string to another string, comparing two string, reversing a string. String and character Built in functions. Functions: Introduction, Using functions, Function declaration/function prototype, Function definition, Function call, Return statement, Passing parameters to a function, Built-in functions. Passing arrays to functions, Scope of variables, Storage Classes, Recursive Functions. Structures: Introduction: Structure Declaration, Typedef declaration, initialization of structures, accessing members of a structures. Pointers: Introduction to pointers, declaring pointer variables.",
+    "extended": "",
+    "topics": [
+     "Strings",
+     "Introduction",
+     "Operations on strings- finding length of a string",
+     "converting characters of a string into uppercase and lowercase",
+     "concatenating two strings",
+     "appending a string to another string",
+     "comparing two string",
+     "reversing a string",
+     "String and character Built in functions",
+     "Functions",
+     "Introduction",
+     "Using functions",
+     "Function declaration/function prototype",
+     "Function definition",
+     "Function call",
+     "Return statement",
+     "Passing parameters to a function",
+     "Built-in functions",
+     "Passing arrays to functions",
+     "Scope of variables",
+     "Storage Classes",
+     "Recursive Functions",
+     "Structures",
+     "Introduction",
+     "Structure Declaration",
+     "Typedef declaration",
+     "initialization of structures",
+     "accessing members of a structures",
+     "Pointers",
+     "Introduction to pointers"
+    ]
+   }
+  ]
+ }
+]
